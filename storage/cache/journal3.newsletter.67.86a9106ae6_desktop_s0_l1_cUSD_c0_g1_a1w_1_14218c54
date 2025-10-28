@@ -1,0 +1,68 @@
+<?php $val = array (
+  'css' => '.module-newsletter-67 .title.module-title{font-family:\'Titillium Web\';font-weight:600;font-size:18px;color:rgba(51, 51, 51, 1);margin-bottom:15px;white-space:normal;overflow:visible;text-overflow:initial;text-align:left;color:rgba(230, 230, 230, 1);text-align:center}.module-newsletter-67 .title.module-title::after{display:none;margin-top:10px;left:initial;right:initial;margin-left:0;margin-right:auto;transform:none;left:50%;right:initial;transform:translate3d(-50%,0,0)}.module-newsletter-67 .title.module-title.page-title>span::after{display:none;margin-top:10px;left:initial;right:initial;margin-left:0;margin-right:auto;transform:none}.module-newsletter-67 .title.module-title::after, .module-newsletter-67 .title.module-title.page-title>span::after{width:50px;height:1px;background:rgba(33,182,214,1)}.module-newsletter-67{text-align:center;justify-content:center}.module-newsletter-67 .module-body>div{align-self:center}.module-newsletter-67 .title::after{left:50%;right:auto;transform:translate3d(-50%,0,0)}.module-newsletter-67 .module-body{flex-direction:column}.module-newsletter-67 .newsletter-text{color:rgba(139, 145, 152, 1);margin-bottom:10px}.module-newsletter-67 .module-body .input-group{height:40px}.module-newsletter-67 .module-body .newsletter-form .input-group
+input{width:500px;max-width:100%}.module-newsletter-67 .btn::before{content:\'\\eb79\' !important;font-family:icomoon !important;margin-right:5px}.module-newsletter-67 .input-group .input-group-btn
+.btn{background:rgba(20, 102, 120, 1)}.module-newsletter-67 .input-group .input-group-btn .btn:hover{background:rgba(33, 182, 214, 1) !important}.module-newsletter-67 .input-group .input-group-btn .btn.btn.disabled::after{font-size:20px}.module-newsletter-67 .checkbox
+label{font-size:12px;color:rgba(139, 145, 152, 1)}.module-newsletter-67 .checkbox label
+a{color:rgba(139, 145, 152, 1)}.module-newsletter-67 .checkbox label a:hover{color:rgba(33, 182, 214, 1)}.module-newsletter-67 .module-body .newsletter-form
+.checkbox{padding-top:12px}',
+  'fonts' => 
+  array (
+    'fonts' => 
+    array (
+      'Titillium Web' => 
+      array (
+        600 => '600',
+      ),
+    ),
+    'subsets' => 
+    array (
+      'latin-ext' => 'latin-ext',
+    ),
+  ),
+  'settings' => 
+  array (
+    'schedule' => 
+    array (
+      'from' => '',
+      'to' => '',
+      'between' => true,
+    ),
+    'title' => 'e-Newsletter',
+    'text' => 'Mit der Anmeldung zu unserem Newsletter bleiben Sie stets über unsere Aktionen und Neuigkeiten informiert.',
+    'placeholder' => 'Ihre E-Mail-Adresse',
+    'buttonType' => 'both',
+    'buttonText' => 'Senden',
+    'tooltipStatus' => true,
+    'tooltipText' => 'Subscribe',
+    'tooltipPosition' => 'top',
+    'subscribedMessage' => 'Sie sind für unseren Newsletter angemeldet.',
+    'subscribedEmail' => true,
+    'subscribedEmailMessage' => '<p>Vielen Dank, dass Sie unseren Newsletter abonniert haben.</p>',
+    'unsubscribeMessage' => 'Sie sind bereits angemeldet. Möchten Sie sich abmelden?',
+    'unsubscribedMessage' => 'Sie wurden von unserer Newsletter-Liste abgemeldet.',
+    'unsubscribedEmail' => true,
+    'unsubscribedEmailMessage' => 'Es tut uns leid, dass Sie sich von unserer Newsletter-Liste abgemeldet haben.',
+    'emailLogo' => false,
+    'adminAlerts' => false,
+    'agree' => '3',
+    'captcha' => true,
+    'status' => true,
+    'id' => 'newsletter-67f384087eaa7',
+    'module_id' => 67,
+    'classes' => 
+    array (
+      0 => 'module',
+      1 => 'module-newsletter',
+      2 => 'module-newsletter-67',
+    ),
+    'action' => 'http://localhost/keramikaoutlet.at/index.php?route=journal3/newsletter/newsletter&amp;module_id=67',
+    'agree_data' => 
+    array (
+      'text' => 'I have read and agree to the <a href="http://localhost/keramikaoutlet.at/index.php?route=information/information/agree&amp;information_id=3" class="agree"><b>Datenschutzerklärung</b></a>',
+      'error' => 'Warning: You must agree to the Datenschutzerklärung!',
+    ),
+    'items' => 
+    array (
+    ),
+  ),
+);

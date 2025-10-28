@@ -1,0 +1,116 @@
+2025-03-28 14:20:27 0 [Note] Reading of all Master_info entries succeeded
+2025-03-28 14:20:27 0 [Note] Added new Master_info '' to hash table
+2025-03-28 14:20:27 0 [Note] c:\xampp7.3\mysql\bin\mysqld.exe: ready for connections.
+Version: '10.4.22-MariaDB'  socket: ''  port: 3306  mariadb.org binary distribution
+2025-03-28 14:20:29 8 [ERROR] mysqld.exe: Table '.\opencart\oc_setting' is marked as crashed and should be repaired
+2025-03-28 14:20:29 8 [Warning] Checking table:   '.\opencart\oc_setting'
+2025-03-28 14:20:29 8 [ERROR] mysqld.exe: Table '.\opencart\oc_currency' is marked as crashed and should be repaired
+2025-03-28 14:20:29 8 [Warning] Checking table:   '.\opencart\oc_currency'
+2025-03-28 14:20:29 8 [ERROR] mysqld.exe: Table '.\opencart\oc_tax_rule' is marked as crashed and should be repaired
+2025-03-28 14:20:29 8 [Warning] Checking table:   '.\opencart\oc_tax_rule'
+2025-03-28 14:20:29 8 [ERROR] mysqld.exe: Table '.\opencart\oc_tax_rate' is marked as crashed and should be repaired
+2025-03-28 14:20:29 8 [Warning] Checking table:   '.\opencart\oc_tax_rate'
+2025-03-28 14:20:29 8 [ERROR] mysqld.exe: Table '.\opencart\oc_tax_rate_to_customer_group' is marked as crashed and should be repaired
+2025-03-28 14:20:29 8 [Warning] Checking table:   '.\opencart\oc_tax_rate_to_customer_group'
+2025-03-28 14:20:29 8 [ERROR] mysqld.exe: Table '.\opencart\oc_zone_to_geo_zone' is marked as crashed and should be repaired
+2025-03-28 14:20:29 8 [Warning] Checking table:   '.\opencart\oc_zone_to_geo_zone'
+2025-03-28 14:20:29 8 [ERROR] mysqld.exe: Table '.\opencart\oc_geo_zone' is marked as crashed and should be repaired
+2025-03-28 14:20:29 8 [Warning] Checking table:   '.\opencart\oc_geo_zone'
+2025-03-28 14:20:29 8 [ERROR] mysqld.exe: Table '.\opencart\oc_weight_class' is marked as crashed and should be repaired
+2025-03-28 14:20:29 8 [Warning] Checking table:   '.\opencart\oc_weight_class'
+2025-03-28 14:20:29 8 [ERROR] mysqld.exe: Table '.\opencart\oc_weight_class_description' is marked as crashed and should be repaired
+2025-03-28 14:20:29 8 [Warning] Checking table:   '.\opencart\oc_weight_class_description'
+2025-03-28 14:20:29 8 [ERROR] mysqld.exe: Table '.\opencart\oc_length_class' is marked as crashed and should be repaired
+2025-03-28 14:20:29 8 [Warning] Checking table:   '.\opencart\oc_length_class'
+2025-03-28 14:20:29 8 [ERROR] mysqld.exe: Table '.\opencart\oc_length_class_description' is marked as crashed and should be repaired
+2025-03-28 14:20:29 8 [Warning] Checking table:   '.\opencart\oc_length_class_description'
+2025-03-28 14:20:29 8 [ERROR] mysqld.exe: Table '.\opencart\oc_event' is marked as crashed and should be repaired
+2025-03-28 14:20:29 8 [Warning] Checking table:   '.\opencart\oc_event'
+2025-03-28 14:20:30 8 [ERROR] mysqld.exe: Table '.\opencart\oc_journal3_skin' is marked as crashed and should be repaired
+2025-03-28 14:20:30 8 [Warning] Checking table:   '.\opencart\oc_journal3_skin'
+2025-03-28 14:20:30 8 [ERROR] mysqld.exe: Table '.\opencart\oc_journal3_variable' is marked as crashed and should be repaired
+2025-03-28 14:20:30 8 [Warning] Checking table:   '.\opencart\oc_journal3_variable'
+2025-03-28 14:20:30 8 [ERROR] mysqld.exe: Table '.\opencart\oc_journal3_style' is marked as crashed and should be repaired
+2025-03-28 14:20:30 8 [Warning] Checking table:   '.\opencart\oc_journal3_style'
+2025-03-28 14:20:30 8 [ERROR] mysqld.exe: Table '.\opencart\oc_journal3_setting' is marked as crashed and should be repaired
+2025-03-28 14:20:30 8 [Warning] Checking table:   '.\opencart\oc_journal3_setting'
+2025-03-28 14:20:30 8 [ERROR] mysqld.exe: Table '.\opencart\oc_journal3_skin_setting' is marked as crashed and should be repaired
+2025-03-28 14:20:30 8 [Warning] Checking table:   '.\opencart\oc_journal3_skin_setting'
+2025-03-28 14:20:31 8 [ERROR] mysqld.exe: Table '.\opencart\oc_layout_route' is marked as crashed and should be repaired
+2025-03-28 14:20:31 8 [Warning] Checking table:   '.\opencart\oc_layout_route'
+2025-03-28 14:20:31 8 [ERROR] mysqld.exe: Table '.\opencart\oc_journal3_layout' is marked as crashed and should be repaired
+2025-03-28 14:20:31 8 [Warning] Checking table:   '.\opencart\oc_journal3_layout'
+2025-03-28 14:20:31 8 [ERROR] mysqld.exe: Table '.\opencart\oc_journal3_module' is marked as crashed and should be repaired
+2025-03-28 14:20:31 8 [Warning] Checking table:   '.\opencart\oc_journal3_module'
+2025-03-28 14:21:41 11 [ERROR] mysqld.exe: Table '.\opencart\oc_language' is marked as crashed and should be repaired
+2025-03-28 14:21:41 11 [Warning] Checking table:   '.\opencart\oc_language'
+2025-03-28 14:21:47 12 [ERROR] mysqld.exe: Table '.\opencart\oc_user' is marked as crashed and should be repaired
+2025-03-28 14:21:47 12 [Warning] Checking table:   '.\opencart\oc_user'
+2025-03-28 14:21:47 12 [ERROR] mysqld.exe: Table '.\opencart\oc_user_group' is marked as crashed and should be repaired
+2025-03-28 14:21:47 12 [Warning] Checking table:   '.\opencart\oc_user_group'
+2025-03-28 14:21:48 13 [ERROR] mysqld.exe: Table '.\opencart\oc_extension' is marked as crashed and should be repaired
+2025-03-28 14:21:48 13 [Warning] Checking table:   '.\opencart\oc_extension'
+2025-03-28 14:21:48 13 [ERROR] mysqld.exe: Table '.\opencart\oc_order_status' is marked as crashed and should be repaired
+2025-03-28 14:21:48 13 [Warning] Checking table:   '.\opencart\oc_order_status'
+2025-03-28 14:21:48 13 [ERROR] mysqld.exe: Table '.\opencart\oc_statistics' is marked as crashed and should be repaired
+2025-03-28 14:21:48 13 [Warning] Checking table:   '.\opencart\oc_statistics'
+2025-03-28 14:21:49 15 [ERROR] mysqld.exe: Table '.\opencart\oc_country' is marked as crashed and should be repaired
+2025-03-28 14:21:49 15 [Warning] Checking table:   '.\opencart\oc_country'
+2025-03-28 14:22:48 20 [ERROR] mysqld.exe: Table '.\opencart\oc_product' is marked as crashed and should be repaired
+2025-03-28 14:22:48 20 [Warning] Checking table:   '.\opencart\oc_product'
+2025-03-28 14:22:48 20 [ERROR] mysqld.exe: Table '.\opencart\oc_product_discount' is marked as crashed and should be repaired
+2025-03-28 14:22:48 20 [Warning] Checking table:   '.\opencart\oc_product_discount'
+2025-03-28 14:22:48 20 [ERROR] mysqld.exe: Table '.\opencart\oc_product_special' is marked as crashed and should be repaired
+2025-03-28 14:22:48 20 [Warning] Checking table:   '.\opencart\oc_product_special'
+2025-03-28 14:22:48 20 [ERROR] mysqld.exe: Table '.\opencart\oc_product_to_category' is marked as crashed and should be repaired
+2025-03-28 14:22:48 20 [Warning] Checking table:   '.\opencart\oc_product_to_category'
+2025-03-28 14:22:48 20 [ERROR] mysqld.exe: Table '.\opencart\oc_product_description' is marked as crashed and should be repaired
+2025-03-28 14:22:48 20 [Warning] Checking table:   '.\opencart\oc_product_description'
+2025-03-28 14:22:48 20 [ERROR] mysqld.exe: Table '.\opencart\oc_product_to_store' is marked as crashed and should be repaired
+2025-03-28 14:22:48 20 [Warning] Checking table:   '.\opencart\oc_product_to_store'
+2025-03-28 14:22:48 20 [ERROR] mysqld.exe: Table '.\opencart\oc_product_image' is marked as crashed and should be repaired
+2025-03-28 14:22:48 20 [Warning] Checking table:   '.\opencart\oc_product_image'
+2025-03-28 14:22:49 20 [ERROR] mysqld.exe: Table '.\opencart\oc_category' is marked as crashed and should be repaired
+2025-03-28 14:22:49 20 [Warning] Checking table:   '.\opencart\oc_category'
+2025-03-28 14:22:49 20 [ERROR] mysqld.exe: Table '.\opencart\oc_category_description' is marked as crashed and should be repaired
+2025-03-28 14:22:49 20 [Warning] Checking table:   '.\opencart\oc_category_description'
+2025-03-28 14:22:49 20 [ERROR] mysqld.exe: Table '.\opencart\oc_category_to_store' is marked as crashed and should be repaired
+2025-03-28 14:22:49 20 [Warning] Checking table:   '.\opencart\oc_category_to_store'
+2025-03-28 14:22:49 20 [ERROR] mysqld.exe: Table '.\opencart\oc_manufacturer' is marked as crashed and should be repaired
+2025-03-28 14:22:49 20 [Warning] Checking table:   '.\opencart\oc_manufacturer'
+2025-03-28 14:22:49 20 [ERROR] mysqld.exe: Table '.\opencart\oc_manufacturer_to_store' is marked as crashed and should be repaired
+2025-03-28 14:22:49 20 [Warning] Checking table:   '.\opencart\oc_manufacturer_to_store'
+2025-03-28 14:22:50 20 [ERROR] mysqld.exe: Table '.\opencart\oc_information' is marked as crashed and should be repaired
+2025-03-28 14:22:50 20 [Warning] Checking table:   '.\opencart\oc_information'
+2025-03-28 14:22:50 20 [ERROR] mysqld.exe: Table '.\opencart\oc_information_description' is marked as crashed and should be repaired
+2025-03-28 14:22:50 20 [Warning] Checking table:   '.\opencart\oc_information_description'
+2025-03-28 14:22:50 20 [ERROR] mysqld.exe: Table '.\opencart\oc_information_to_store' is marked as crashed and should be repaired
+2025-03-28 14:22:50 20 [Warning] Checking table:   '.\opencart\oc_information_to_store'
+2025-03-28 14:22:50 20 [ERROR] mysqld.exe: Table '.\opencart\oc_product_reward' is marked as crashed and should be repaired
+2025-03-28 14:22:50 20 [Warning] Checking table:   '.\opencart\oc_product_reward'
+2025-03-28 14:22:50 20 [ERROR] mysqld.exe: Table '.\opencart\oc_stock_status' is marked as crashed and should be repaired
+2025-03-28 14:22:50 20 [Warning] Checking table:   '.\opencart\oc_stock_status'
+2025-03-28 14:23:48 22 [ERROR] mysqld.exe: Table '.\opencart\oc_customer_group' is marked as crashed and should be repaired
+2025-03-28 14:23:48 22 [Warning] Checking table:   '.\opencart\oc_customer_group'
+2025-03-28 14:23:48 22 [ERROR] mysqld.exe: Table '.\opencart\oc_customer_group_description' is marked as crashed and should be repaired
+2025-03-28 14:23:48 22 [Warning] Checking table:   '.\opencart\oc_customer_group_description'
+2025-03-28 14:23:48 22 [ERROR] mysqld.exe: Table '.\opencart\oc_module' is marked as crashed and should be repaired
+2025-03-28 14:23:48 22 [Warning] Checking table:   '.\opencart\oc_module'
+2025-03-28 14:23:48 22 [ERROR] mysqld.exe: Table '.\opencart\oc_attribute' is marked as crashed and should be repaired
+2025-03-28 14:23:48 22 [Warning] Checking table:   '.\opencart\oc_attribute'
+2025-03-28 14:23:48 22 [ERROR] mysqld.exe: Table '.\opencart\oc_attribute_description' is marked as crashed and should be repaired
+2025-03-28 14:23:48 22 [Warning] Checking table:   '.\opencart\oc_attribute_description'
+2025-03-28 14:23:48 22 [ERROR] mysqld.exe: Table '.\opencart\oc_attribute_group' is marked as crashed and should be repaired
+2025-03-28 14:23:48 22 [Warning] Checking table:   '.\opencart\oc_attribute_group'
+2025-03-28 14:23:48 22 [ERROR] mysqld.exe: Table '.\opencart\oc_attribute_group_description' is marked as crashed and should be repaired
+2025-03-28 14:23:48 22 [Warning] Checking table:   '.\opencart\oc_attribute_group_description'
+2025-03-28 14:23:48 22 [ERROR] mysqld.exe: Table '.\opencart\oc_option' is marked as crashed and should be repaired
+2025-03-28 14:23:48 22 [Warning] Checking table:   '.\opencart\oc_option'
+2025-03-28 14:23:48 22 [ERROR] mysqld.exe: Table '.\opencart\oc_option_description' is marked as crashed and should be repaired
+2025-03-28 14:23:48 22 [Warning] Checking table:   '.\opencart\oc_option_description'
+2025-03-28 14:24:04 26 [ERROR] mysqld.exe: Table '.\opencart\oc_category_path' is marked as crashed and should be repaired
+2025-03-28 14:24:04 26 [Warning] Checking table:   '.\opencart\oc_category_path'
+2025-03-28 14:24:27 30 [ERROR] mysqld.exe: Table '.\opencart\oc_layout' is marked as crashed and should be repaired
+2025-03-28 14:24:27 30 [Warning] Checking table:   '.\opencart\oc_layout'
+2025-03-31  9:39:59 42 [ERROR] mysqld.exe: Table '.\opencart\oc_tax_class' is marked as crashed and should be repaired
+2025-03-31  9:39:59 42 [Warning] Checking table:   '.\opencart\oc_tax_class'

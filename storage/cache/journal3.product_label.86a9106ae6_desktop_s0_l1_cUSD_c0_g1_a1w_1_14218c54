@@ -1,0 +1,239 @@
+<?php $val = array (
+  'data' => 
+  array (
+    339 => 
+    array (
+      'php' => 
+      array (
+        'type' => 'custom',
+        'label' => '2CM',
+        'display' => 'default',
+      ),
+      'js' => 
+      array (
+      ),
+      'fonts' => 
+      array (
+        'fonts' => 
+        array (
+          'Titillium Web' => 
+          array (
+            700 => '700',
+          ),
+        ),
+        'subsets' => 
+        array (
+          'latin-ext' => 'latin-ext',
+        ),
+      ),
+      'css' => '.product-label-default.product-label-339{display:flex;margin-top:0px;margin-right:5px;margin-bottom:5px;margin-left:0px;position:absolute;top:initial;right:0;bottom:0;left:initial}.product-label-diagonal.product-label-339{display:block}.product-label-diagonal.product-label-339>b{transform:scale(calc(10 / 10))}.product-label-339
+b{font-family:\'Titillium Web\';font-weight:700;font-size:16px;color:rgba(255, 255, 255, 1);text-transform:uppercase;background:rgba(43, 170, 180, 1);padding:6px;font-size:16px;background:rgba(20, 102, 120, 1)}.product-label-339.product-label-default
+b{min-width:60px}.product-info .product-label-default.product-label-339{position:absolute;top:initial;right:0;bottom:0;left:initial}.product-info .product-label-diagonal.product-label-339>b{transform:scale(calc(10 / 10))}.product-info .product-image .product-label-default.product-label-339{display:flex}.product-info .product-image .product-label-diagonal.product-label-339{display:block}',
+    ),
+    342 => 
+    array (
+      'php' => 
+      array (
+        'type' => 'custom',
+        'label' => '',
+        'display' => 'default',
+      ),
+      'js' => 
+      array (
+      ),
+      'fonts' => 
+      array (
+        'fonts' => 
+        array (
+          'Titillium Web' => 
+          array (
+            700 => '700',
+          ),
+        ),
+        'subsets' => 
+        array (
+          'latin-ext' => 'latin-ext',
+        ),
+      ),
+      'css' => '.product-label-default.product-label-342{display:flex;margin-top:0px;margin-right:0px;margin-left:-5px;position:absolute;top:0;right:initial;bottom:initial;left:0}.product-label-diagonal.product-label-342{display:block}.product-label-diagonal.product-label-342>b{transform:scale(calc(10 / 10))}.product-label-342
+b{font-family:\'Titillium Web\';font-weight:700;font-size:16px;color:rgba(255, 255, 255, 1);text-transform:uppercase;background:rgba(43, 170, 180, 1);padding:6px;font-size:16px;background:none}.product-label-342.product-label-default
+b{min-width:60px}.product-label-342 b::before{content:\'\\f005\' !important;font-family:icomoon !important;font-size:23px;color:rgba(242, 242, 30, 1)}.product-info .product-label-default.product-label-342{position:absolute;top:0;right:initial;bottom:initial;left:0;margin-left:-5px}.product-info .product-label-diagonal.product-label-342>b{transform:scale(calc(10 / 10))}.product-info .product-image .product-label-default.product-label-342{display:flex}.product-info .product-image .product-label-diagonal.product-label-342{display:block}',
+    ),
+    233 => 
+    array (
+      'php' => 
+      array (
+        'type' => 'special',
+        'label' => 'Label',
+        'display' => 'default',
+      ),
+      'js' => 
+      array (
+      ),
+      'fonts' => 
+      array (
+        'fonts' => 
+        array (
+          'Titillium Web' => 
+          array (
+            700 => '700',
+          ),
+        ),
+        'subsets' => 
+        array (
+          'latin-ext' => 'latin-ext',
+        ),
+      ),
+      'css' => '.product-label-default.product-label-233{display:flex;margin-top:5px;margin-right:5px;position:relative;top:0;right:0;bottom:initial;left:initial;justify-content:flex-end}.product-label-diagonal.product-label-233{display:block}.product-label-diagonal.product-label-233>b{transform:scale(calc(10 / 10))}.product-label-233
+b{font-family:\'Titillium Web\';font-weight:700;font-size:16px;color:rgba(255, 255, 255, 1);text-transform:uppercase;background:rgba(43, 170, 180, 1);padding:6px;font-size:16px;background:rgba(218, 91, 70, 1)}.product-label-233.product-label-default
+b{min-width:60px}.product-info .product-label-diagonal.product-label-233>b{transform:scale(calc(10 / 10))}',
+    ),
+    29 => 
+    array (
+      'php' => 
+      array (
+        'type' => 'custom',
+        'label' => 'Novo',
+        'display' => 'diagonal',
+      ),
+      'js' => 
+      array (
+      ),
+      'fonts' => 
+      array (
+      ),
+      'css' => '.product-label-default.product-label-29{display:flex;margin-top:5px;margin-right:5px;position:relative;top:0;right:0;bottom:initial;left:initial;justify-content:flex-end}.product-label-diagonal.product-label-29{display:block;margin:20px;top:0;left:0;right:initial;bottom:initial;transform:translate3d(-130px, 8px, 0) rotate(-45deg)}.product-label-diagonal.product-label-29>b{transform:scale(calc(10 / 10))}.product-label-29
+b{background:rgba(33, 182, 214, 1)}.product-info .product-label-diagonal.product-label-29>b{transform:scale(calc(10 / 10))}.product-info .product-image .product-label-default.product-label-29{display:flex}.product-info .product-image .product-label-diagonal.product-label-29{display:block}',
+    ),
+    30 => 
+    array (
+      'php' => 
+      array (
+        'type' => 'outofstock',
+        'label' => 'Po naročilu',
+        'display' => 'diagonal',
+      ),
+      'js' => 
+      array (
+      ),
+      'fonts' => 
+      array (
+        'fonts' => 
+        array (
+          'Titillium Web' => 
+          array (
+            700 => '700',
+          ),
+        ),
+        'subsets' => 
+        array (
+          'latin-ext' => 'latin-ext',
+        ),
+      ),
+      'css' => '.product-label-default.product-label-30{display:flex;position:relative;top:0;right:0;bottom:initial;left:initial;justify-content:flex-end}.product-label-diagonal.product-label-30{display:block;margin:20px;top:0;left:0;right:initial;bottom:initial;transform:translate3d(-130px, 8px, 0) rotate(-45deg)}.product-label-diagonal.product-label-30>b{transform:scale(calc(10 / 10))}.product-label-30
+b{font-family:\'Titillium Web\';font-weight:700;font-size:16px;color:rgba(255, 255, 255, 1);text-transform:uppercase;background:rgba(43, 170, 180, 1);padding:6px;background:rgba(218, 91, 70, 1)}.product-label-30.product-label-default
+b{min-width:60px}.product-info .product-label-diagonal.product-label-30>b{transform:scale(calc(10 / 10))}',
+    ),
+    340 => 
+    array (
+      'php' => 
+      array (
+        'type' => 'custom',
+        'label' => 'INOUT',
+        'display' => 'default',
+      ),
+      'js' => 
+      array (
+      ),
+      'fonts' => 
+      array (
+        'fonts' => 
+        array (
+          'Titillium Web' => 
+          array (
+            700 => '700',
+          ),
+        ),
+        'subsets' => 
+        array (
+          'latin-ext' => 'latin-ext',
+        ),
+      ),
+      'css' => '.product-label-default.product-label-340{display:flex;margin-top:0px;margin-right:5px;margin-bottom:5px;margin-left:0px;position:absolute;top:initial;right:0;bottom:0;left:initial}.product-label-diagonal.product-label-340{display:block}.product-label-diagonal.product-label-340>b{transform:scale(calc(10 / 10))}.product-label-340
+b{font-family:\'Titillium Web\';font-weight:700;font-size:16px;color:rgba(255, 255, 255, 1);text-transform:uppercase;background:rgba(43, 170, 180, 1);padding:6px;font-size:16px;background:rgba(20, 102, 120, 1)}.product-label-340.product-label-default
+b{min-width:60px}.product-info .product-label-default.product-label-340{position:absolute;top:initial;right:0;bottom:0;left:initial}.product-info .product-label-diagonal.product-label-340>b{transform:scale(calc(10 / 10))}.product-info .product-image .product-label-default.product-label-340{display:flex}.product-info .product-image .product-label-diagonal.product-label-340{display:block}',
+    ),
+    341 => 
+    array (
+      'php' => 
+      array (
+        'type' => 'custom',
+        'label' => 'PO NAROČILU',
+        'display' => 'default',
+      ),
+      'js' => 
+      array (
+      ),
+      'fonts' => 
+      array (
+        'fonts' => 
+        array (
+          'Titillium Web' => 
+          array (
+            700 => '700',
+          ),
+        ),
+        'subsets' => 
+        array (
+          'latin-ext' => 'latin-ext',
+        ),
+      ),
+      'css' => '.product-label-default.product-label-341{display:none;margin-top:0px;margin-bottom:5px;margin-left:5px;position:absolute;top:initial;right:initial;bottom:0;left:0}.product-label-diagonal.product-label-341{display:none;margin:20px;top:0;left:0;right:initial;bottom:initial;transform:translate3d(-130px, 8px, 0) rotate(-45deg)}.product-label-diagonal.product-label-341>b{transform:scale(calc(10 / 10))}.product-label-341
+b{font-family:\'Titillium Web\';font-weight:700;font-size:16px;color:rgba(255, 255, 255, 1);text-transform:uppercase;background:rgba(43, 170, 180, 1);padding:6px;font-size:16px;background:rgba(234, 187, 85, 1)}.product-label-341.product-label-default
+b{min-width:60px}.product-info .product-label-default.product-label-341{position:absolute;top:initial;right:initial;bottom:0;left:0;margin-bottom:5px;margin-left:5px}.product-info .product-label-diagonal.product-label-341>b{transform:scale(calc(10 / 10))}.product-info .product-image .product-label-default.product-label-341{display:flex}.product-info .product-image .product-label-diagonal.product-label-341{display:block}',
+    ),
+    362 => 
+    array (
+      'php' => 
+      array (
+        'type' => 'custom',
+        'label' => '6-KOTNIKI',
+        'display' => 'default',
+      ),
+      'js' => 
+      array (
+      ),
+      'fonts' => 
+      array (
+        'fonts' => 
+        array (
+          'Titillium Web' => 
+          array (
+            700 => '700',
+          ),
+        ),
+        'subsets' => 
+        array (
+          'latin-ext' => 'latin-ext',
+        ),
+      ),
+      'css' => '.product-label-default.product-label-362{display:flex;margin-top:0px;margin-right:5px;margin-bottom:7px;position:absolute;top:initial;right:0;bottom:0;left:initial}.product-label-diagonal.product-label-362{display:block;margin:20px;top:0;left:0;right:initial;bottom:initial;transform:translate3d(-130px, 8px, 0) rotate(-45deg)}.product-label-diagonal.product-label-362>b{transform:scale(calc(10 / 10))}.product-label-362
+b{font-family:\'Titillium Web\';font-weight:700;font-size:16px;color:rgba(255, 255, 255, 1);text-transform:uppercase;background:rgba(43, 170, 180, 1);padding:6px;font-size:16px;background:rgba(20, 102, 120, 1)}.product-label-362.product-label-default
+b{min-width:60px;min-width:30px;min-height:26px}.product-info .product-label-default.product-label-362{position:absolute;top:initial;right:initial;bottom:0;left:0;margin-bottom:5px;margin-left:5px}.product-info .product-label-diagonal.product-label-362>b{transform:scale(calc(10 / 10))}.product-info .product-image .product-label-default.product-label-362{display:none}.product-info .product-image .product-label-diagonal.product-label-362{display:none}',
+    ),
+  ),
+  'all' => 
+  array (
+  ),
+  'special' => 
+  array (
+    233 => 233,
+  ),
+  'outofstock' => 
+  array (
+    30 => 30,
+  ),
+  'custom' => 
+  array (
+  ),
+);

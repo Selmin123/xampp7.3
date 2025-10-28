@@ -1,0 +1,2 @@
+2025-03-28 12:56:45 - PHP Warning:  curl_getinfo(): supplied resource is not a valid cURL handle resource in C:\xampp7.3\htdocs\keramikaoutlet.at\admin\controller\extension\extension\promotion.php on line 17
+2025-03-28 12:56:52 - PHP Warning:  curl_getinfo(): supplied resource is not a valid cURL handle resource in C:\xampp7.3\htdocs\keramikaoutlet.at\admin\controller\extension\extension\promotion.php on line 17

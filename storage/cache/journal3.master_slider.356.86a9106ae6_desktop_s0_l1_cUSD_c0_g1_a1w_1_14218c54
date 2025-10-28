@@ -1,0 +1,489 @@
+<?php $val = array (
+  'css' => '.module-master_slider-356 .ms-container{background:rgba(255,255,255,1)}.module-master_slider-356::before{background:none}.module-master_slider-356 .ms-view{overflow:hidden}.module-master_slider-356 .static-text-1{top:0;left:0;right:auto;bottom:auto;transform:none}.module-master_slider-356 .static-text-1
+span{transform:scale(calc(100 / 100));transform-origin:center}.module-master_slider-356 .static-text-2{top:auto;left:0;right:auto;bottom:0;transform:translate3d(0, 0, 0)}.module-master_slider-356 .static-text-2
+span{transform:scale(calc(100 / 100));transform-origin:center}.desktop .module-master_slider-356 .ms-nav-next{opacity:0}.desktop .module-master_slider-356 .ms-nav-prev{opacity:0}.desktop .module-master_slider-356 .ms-container:hover .ms-nav-next{opacity:1}.desktop .module-master_slider-356 .ms-container:hover .ms-nav-prev{opacity:1}.module-master_slider-356 .ms-nav-next{display:flex;left:auto;right:0;top:50%;bottom:auto;transform:translateY(-100%)}.module-master_slider-356 .ms-nav-prev{display:flex;left:auto;right:0;top:50%;bottom:auto;transform:translateY(0)}.module-master_slider-356 .ms-nav-next::before, .module-master_slider-356 .ms-nav-prev::before{content:\'\\e9b1\' !important;font-family:icomoon !important;color:rgba(51, 51, 51, 1)}.desktop .module-master_slider-356 .ms-nav-next:hover::before, .desktop .module-master_slider-356 .ms-nav-prev:hover::before{color:rgba(255, 255, 255, 1)}.module-master_slider-356 .ms-nav-next, .module-master_slider-356 .ms-nav-prev{width:50px;height:50px;background:rgba(250, 250, 250, 1)}.module-master_slider-356 .ms-nav-next:hover, .module-master_slider-356 .ms-nav-prev:hover{background:rgba(44, 54, 64, 1)}.desktop .module-master_slider-356 .ms-container .ms-bullets{opacity:0}.desktop .module-master_slider-356 .ms-container:hover .ms-bullets{opacity:1}.module-master_slider-356 .ms-bullets{display:block;top:0;bottom:auto;left:50%;right:auto;transform:translateX(-50%);;padding:10px}.module-master_slider-356 .ms-bullets .ms-bullets-count{flex-direction:row}.module-master_slider-356 .ms-bullets .ms-bullet{margin:calc(8px / 2) !important;background:rgba(255, 255, 255, 1);border-radius:10px}.module-master_slider-356 .ms-bullet{width:15px;height:5px}.desktop .module-master_slider-356 .ms-bullets .ms-bullet:hover, .module-master_slider-356 .ms-bullets .ms-bullet-selected{background:rgba(218, 91, 70, 1)}.module-master_slider-356 .ms-thumb-list{display:block;padding:10px
+0;top:auto !important;bottom:0 !important;order:2}.module-master_slider-356 .ms-thumb-list .ms-thumb-frame{margin-right:10px !important;opacity: .75}.module-master_slider-356 .ms-thumb-frame{border-width:3px;border-style:solid;border-radius:4px}.module-master_slider-356 .ms-timerbar{display:none;top:0 !important;bottom:auto !important}.module-master_slider-356 .master-slider .ms-time-bar{background-color:rgba(218, 91, 70, 1) !important;height:1px !important}.module-master_slider-356{background:none !important}@media (max-width: 1024px){.module-master_slider-356 .ms-nav-next{display:none}.module-master_slider-356 .ms-nav-prev{display:none}}.module-master_slider-356 .module-item-1{background:rgba(255, 255, 255, 1)}.module-master_slider-356 .module-item-1 .module-subitem-1.ms-layer-hotspot .ms-point-center{width:20px;height:20px}.module-master_slider-356 .module-item-1 .module-subitem-1{display:block;visibility:visible !important}.module-master_slider-356 .module-item-1 .module-subitem-1.ms-layer-button{transform:scale(calc(100 / 100));transform-origin:center}.module-master_slider-356 .module-item-1 .module-subitem-1.ms-layer-shape{width:700px;height:400px;background:rgba(255, 255, 255, 0.6)}.module-master_slider-356 .module-item-1 .module-subitem-1.ms-layer-image{box-shadow:0 15px 90px -10px rgba(0, 0, 0, 0.2)}.module-master_slider-356 .module-item-1 .module-subitem-1.ms-layer-video{width:400px;height:225px}.module-master_slider-356 .module-item-2{background:rgba(255, 255, 255, 1)}.module-master_slider-356 .module-item-2 .module-subitem-1.ms-layer-hotspot .ms-point-center{width:20px;height:20px}.module-master_slider-356 .module-item-2 .module-subitem-1{display:block;visibility:visible !important}.module-master_slider-356 .module-item-2 .module-subitem-1.ms-layer-button{transform:scale(calc(100 / 100));transform-origin:center}.module-master_slider-356 .module-item-2 .module-subitem-1.ms-layer-shape{width:700px;height:400px;background:rgba(255, 255, 255, 0.6)}.module-master_slider-356 .module-item-2 .module-subitem-1.ms-layer-image{box-shadow:0 15px 90px -10px rgba(0, 0, 0, 0.2)}.module-master_slider-356 .module-item-2 .module-subitem-1.ms-layer-video{width:400px;height:225px}.module-master_slider-356 .module-item-3{background:rgba(255, 255, 255, 1)}.module-master_slider-356 .module-item-3 .module-subitem-1.ms-layer-hotspot .ms-point-center{width:20px;height:20px}.module-master_slider-356 .module-item-3 .module-subitem-1{display:block;visibility:visible !important}.module-master_slider-356 .module-item-3 .module-subitem-1.ms-layer-button{transform:scale(calc(100 / 100));transform-origin:center}.module-master_slider-356 .module-item-3 .module-subitem-1.ms-layer-shape{width:700px;height:400px;background:rgba(255, 255, 255, 0.6)}.module-master_slider-356 .module-item-3 .module-subitem-1.ms-layer-image{box-shadow:0 15px 90px -10px rgba(0, 0, 0, 0.2)}.module-master_slider-356 .module-item-3 .module-subitem-1.ms-layer-video{width:400px;height:225px}.module-master_slider-356 .module-item-4{background:rgba(255, 255, 255, 1)}.module-master_slider-356 .module-item-4 .module-subitem-1.ms-layer-hotspot .ms-point-center{width:20px;height:20px}.module-master_slider-356 .module-item-4 .module-subitem-1{display:block;visibility:visible !important}.module-master_slider-356 .module-item-4 .module-subitem-1.ms-layer-button{transform:scale(calc(100 / 100));transform-origin:center}.module-master_slider-356 .module-item-4 .module-subitem-1.ms-layer-shape{width:700px;height:400px;background:rgba(255, 255, 255, 0.6)}.module-master_slider-356 .module-item-4 .module-subitem-1.ms-layer-image{box-shadow:0 15px 90px -10px rgba(0, 0, 0, 0.2)}.module-master_slider-356 .module-item-4 .module-subitem-1.ms-layer-video{width:400px;height:225px}',
+  'fonts' => 
+  array (
+  ),
+  'settings' => 
+  array (
+    'schedule' => 
+    array (
+      'from' => '',
+      'to' => '',
+      'between' => true,
+    ),
+    'shuffle' => false,
+    'imageDimensions' => 
+    array (
+      'width' => 740,
+      'height' => 280,
+      'resize' => 'fit',
+    ),
+    'sliderDimensions' => 
+    array (
+      'width' => 740,
+      'height' => 280,
+      'resize' => 'fill',
+    ),
+    'parallaxMode' => true,
+    'parallax' => '35',
+    'layout' => 'partialview',
+    'layoutTablet' => '',
+    'layoutPhone' => '',
+    'bottomOffset' => '',
+    'bottomOffsetTablet' => '',
+    'bottomOffsetPhone' => '',
+    'staticTextType' => 'text',
+    'staticText' => '',
+    'staticTextLink' => 
+    array (
+      'type' => '',
+      'id' => '',
+      'href' => '',
+      'name' => '',
+      'total' => NULL,
+      'attrs' => 
+      array (
+      ),
+      'classes' => 
+      array (
+      ),
+    ),
+    'static2TextType' => 'text',
+    'static2Text' => '',
+    'static2TextLink' => 
+    array (
+      'type' => '',
+      'id' => '',
+      'href' => '',
+      'name' => '',
+      'total' => NULL,
+      'attrs' => 
+      array (
+      ),
+      'classes' => 
+      array (
+      ),
+    ),
+    'delay' => '3000',
+    'thumbnails' => false,
+    'thumbnailsDimensions' => 
+    array (
+      'width' => 50,
+      'height' => 50,
+      'resize' => 'fill',
+    ),
+    'lazyLoad' => true,
+    'status' => true,
+    'id' => 'master_slider-67f384080648c',
+    'module_id' => 356,
+    'classes' => 
+    array (
+      0 => 'module',
+      1 => 'module-master_slider',
+      2 => 'module-master_slider-356',
+      'fullscreen-slider' => false,
+    ),
+    'width' => 740,
+    'height' => 280,
+    'options' => 
+    array (
+      'width' => 740,
+      'height' => 280,
+      'layout' => 'partialview',
+      'smoothHeight' => false,
+      'centerControls' => false,
+      'parallaxMode' => 'swipe',
+      'instantStartLayers' => true,
+      'loop' => true,
+      'dir' => 'h',
+      'autoHeight' => false,
+      'rtl' => false,
+      'startOnAppear' => false,
+      'autoplay' => true,
+      'overPause' => true,
+      'shuffle' => false,
+      'view' => 'fadeBasic',
+      'speed' => '8',
+      'swipe' => false,
+      'mouse' => true,
+      'controls' => 
+      array (
+        'timebar' => 
+        array (
+          'autohide' => false,
+          'inset' => true,
+          'align' => 'top',
+        ),
+      ),
+    ),
+    'first_image' => 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAuQAAAEYAQMAAAAu0nHZAAAABlBMVEUAAAAEAgSXNbeIAAAAAXRSTlMAQObYZgAAAAlwSFlzAAAOxAAADsQBlSsOGwAAAC5JREFUeNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABqZtAAAcSilvcAAAAASUVORK5CYII=',
+    'first_alt' => '',
+    'items' => 
+    array (
+      1 => 
+      array (
+        'type' => 'custom',
+        'alt' => '',
+        'videoType' => 'html5',
+        'link' => 
+        array (
+          'type' => 'custom',
+          'id' => '',
+          'href' => 'https://www.keramikaoutlet.si/virtualno/',
+          'name' => '',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'id' => '356-1',
+        'classes' => 
+        array (
+          0 => 'module-item',
+          1 => 'module-item-1',
+          2 => 'ms-slide',
+        ),
+        'delay' => 3.0,
+        'image' => 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAuQAAAEYAQMAAAAu0nHZAAAABlBMVEUAAAAEAgSXNbeIAAAAAXRSTlMAQObYZgAAAAlwSFlzAAAOxAAADsQBlSsOGwAAAC5JREFUeNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABqZtAAAcSilvcAAAAASUVORK5CYII=',
+        'image2x' => false,
+        'thumb' => false,
+        'items' => 
+        array (
+          1 => 
+          array (
+            'type' => 'image',
+            'text' => '',
+            'alt' => '',
+            'videoType' => 'html5',
+            'link' => 
+            array (
+              'type' => '',
+              'id' => '',
+              'href' => '',
+              'name' => '',
+              'total' => NULL,
+              'attrs' => 
+              array (
+              ),
+              'classes' => 
+              array (
+              ),
+            ),
+            'imageDimensions' => 
+            array (
+              'width' => 740,
+              'height' => 280,
+              'resize' => 'fill',
+            ),
+            'id' => '356-1-1',
+            'classes' => 
+            array (
+              0 => 'module-subitem',
+              1 => 'module-subitem-1',
+              2 => 'ms-layer',
+              3 => 'ms-layer-image',
+              'btn' => false,
+              'no-show-effect' => false,
+              'ms-caption' => false,
+            ),
+            'data' => 
+            array (
+              0 => 'data-resize="true"',
+              1 => 'data-origin="mc"',
+              2 => 'data-parallax="0"',
+              3 => 'data-type="image"',
+              4 => 'data-position="normal"',
+              5 => 'data-effect="fade"',
+              6 => 'data-delay=""',
+              7 => 'data-duration="800"',
+              8 => 'data-ease="easeOutQuad"',
+              9 => 'data-hide-effect="fade"',
+              10 => 'data-hide-delay="0"',
+              11 => 'data-hide-duration="0"',
+            ),
+            'width' => 740,
+            'height' => 280,
+            'image' => 'http://localhost/keramikaoutlet.at/image/cache/placeholder-740x280w.png',
+          ),
+        ),
+      ),
+      2 => 
+      array (
+        'type' => 'custom',
+        'alt' => '',
+        'videoType' => 'html5',
+        'link' => 
+        array (
+          'type' => 'custom',
+          'id' => '',
+          'href' => 'https://www.keramikaoutlet.si/virtualno/',
+          'name' => '',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'id' => '356-2',
+        'classes' => 
+        array (
+          0 => 'module-item',
+          1 => 'module-item-2',
+          2 => 'ms-slide',
+        ),
+        'delay' => 3.0,
+        'image' => 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAuQAAAEYAQMAAAAu0nHZAAAABlBMVEUAAAAEAgSXNbeIAAAAAXRSTlMAQObYZgAAAAlwSFlzAAAOxAAADsQBlSsOGwAAAC5JREFUeNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABqZtAAAcSilvcAAAAASUVORK5CYII=',
+        'image2x' => false,
+        'thumb' => false,
+        'items' => 
+        array (
+          1 => 
+          array (
+            'type' => 'image',
+            'text' => '',
+            'alt' => '',
+            'videoType' => 'html5',
+            'link' => 
+            array (
+              'type' => '',
+              'id' => '',
+              'href' => '',
+              'name' => '',
+              'total' => NULL,
+              'attrs' => 
+              array (
+              ),
+              'classes' => 
+              array (
+              ),
+            ),
+            'imageDimensions' => 
+            array (
+              'width' => 740,
+              'height' => 280,
+              'resize' => 'fill',
+            ),
+            'id' => '356-2-1',
+            'classes' => 
+            array (
+              0 => 'module-subitem',
+              1 => 'module-subitem-1',
+              2 => 'ms-layer',
+              3 => 'ms-layer-image',
+              'btn' => false,
+              'no-show-effect' => false,
+              'ms-caption' => false,
+            ),
+            'data' => 
+            array (
+              0 => 'data-resize="true"',
+              1 => 'data-origin="mc"',
+              2 => 'data-parallax="0"',
+              3 => 'data-type="image"',
+              4 => 'data-position="normal"',
+              5 => 'data-effect="fade"',
+              6 => 'data-delay=""',
+              7 => 'data-duration="800"',
+              8 => 'data-ease="easeOutQuad"',
+              9 => 'data-hide-effect="fade"',
+              10 => 'data-hide-delay="0"',
+              11 => 'data-hide-duration="0"',
+            ),
+            'width' => 740,
+            'height' => 280,
+            'image' => 'http://localhost/keramikaoutlet.at/image/cache/placeholder-740x280w.png',
+          ),
+        ),
+      ),
+      3 => 
+      array (
+        'type' => 'custom',
+        'alt' => '',
+        'videoType' => 'html5',
+        'link' => 
+        array (
+          'type' => 'custom',
+          'id' => '',
+          'href' => 'https://www.keramikaoutlet.si/virtualno/',
+          'name' => '',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'id' => '356-3',
+        'classes' => 
+        array (
+          0 => 'module-item',
+          1 => 'module-item-3',
+          2 => 'ms-slide',
+        ),
+        'delay' => 3.0,
+        'image' => 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAuQAAAEYAQMAAAAu0nHZAAAABlBMVEUAAAAEAgSXNbeIAAAAAXRSTlMAQObYZgAAAAlwSFlzAAAOxAAADsQBlSsOGwAAAC5JREFUeNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABqZtAAAcSilvcAAAAASUVORK5CYII=',
+        'image2x' => false,
+        'thumb' => false,
+        'items' => 
+        array (
+          1 => 
+          array (
+            'type' => 'image',
+            'text' => '',
+            'alt' => '',
+            'videoType' => 'html5',
+            'link' => 
+            array (
+              'type' => '',
+              'id' => '',
+              'href' => '',
+              'name' => '',
+              'total' => NULL,
+              'attrs' => 
+              array (
+              ),
+              'classes' => 
+              array (
+              ),
+            ),
+            'imageDimensions' => 
+            array (
+              'width' => 740,
+              'height' => 280,
+              'resize' => 'fill',
+            ),
+            'id' => '356-3-1',
+            'classes' => 
+            array (
+              0 => 'module-subitem',
+              1 => 'module-subitem-1',
+              2 => 'ms-layer',
+              3 => 'ms-layer-image',
+              'btn' => false,
+              'no-show-effect' => false,
+              'ms-caption' => false,
+            ),
+            'data' => 
+            array (
+              0 => 'data-resize="true"',
+              1 => 'data-origin="mc"',
+              2 => 'data-parallax="0"',
+              3 => 'data-type="image"',
+              4 => 'data-position="normal"',
+              5 => 'data-effect="fade"',
+              6 => 'data-delay=""',
+              7 => 'data-duration="800"',
+              8 => 'data-ease="easeOutQuad"',
+              9 => 'data-hide-effect="fade"',
+              10 => 'data-hide-delay="0"',
+              11 => 'data-hide-duration="0"',
+            ),
+            'width' => 740,
+            'height' => 280,
+            'image' => 'http://localhost/keramikaoutlet.at/image/cache/placeholder-740x280w.png',
+          ),
+        ),
+      ),
+      4 => 
+      array (
+        'type' => 'custom',
+        'alt' => '',
+        'videoType' => 'html5',
+        'link' => 
+        array (
+          'type' => 'custom',
+          'id' => '',
+          'href' => 'https://www.keramikaoutlet.si/virtualno/',
+          'name' => '',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'id' => '356-4',
+        'classes' => 
+        array (
+          0 => 'module-item',
+          1 => 'module-item-4',
+          2 => 'ms-slide',
+        ),
+        'delay' => 3.0,
+        'image' => 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAuQAAAEYAQMAAAAu0nHZAAAABlBMVEUAAAAEAgSXNbeIAAAAAXRSTlMAQObYZgAAAAlwSFlzAAAOxAAADsQBlSsOGwAAAC5JREFUeNrtwQEBAAAAgJD+r+4ICgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABqZtAAAcSilvcAAAAASUVORK5CYII=',
+        'image2x' => false,
+        'thumb' => false,
+        'items' => 
+        array (
+          1 => 
+          array (
+            'type' => 'image',
+            'text' => '',
+            'alt' => '',
+            'videoType' => 'html5',
+            'link' => 
+            array (
+              'type' => '',
+              'id' => '',
+              'href' => '',
+              'name' => '',
+              'total' => NULL,
+              'attrs' => 
+              array (
+              ),
+              'classes' => 
+              array (
+              ),
+            ),
+            'imageDimensions' => 
+            array (
+              'width' => 740,
+              'height' => 280,
+              'resize' => 'fill',
+            ),
+            'id' => '356-4-1',
+            'classes' => 
+            array (
+              0 => 'module-subitem',
+              1 => 'module-subitem-1',
+              2 => 'ms-layer',
+              3 => 'ms-layer-image',
+              'btn' => false,
+              'no-show-effect' => false,
+              'ms-caption' => false,
+            ),
+            'data' => 
+            array (
+              0 => 'data-resize="true"',
+              1 => 'data-origin="mc"',
+              2 => 'data-parallax="0"',
+              3 => 'data-type="image"',
+              4 => 'data-position="normal"',
+              5 => 'data-effect="fade"',
+              6 => 'data-delay=""',
+              7 => 'data-duration="800"',
+              8 => 'data-ease="easeOutQuad"',
+              9 => 'data-hide-effect="fade"',
+              10 => 'data-hide-delay="0"',
+              11 => 'data-hide-duration="0"',
+            ),
+            'width' => 740,
+            'height' => 280,
+            'image' => 'http://localhost/keramikaoutlet.at/image/cache/placeholder-740x280w.png',
+          ),
+        ),
+      ),
+    ),
+    'first_image2x' => false,
+  ),
+);
